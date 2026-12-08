@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ラブボーイ — Firmware Updater</title>
-<script type="module" src="https://unpkg.com"></script>
+  <script type="module" src="https://unpkg.com"></script>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, sans-serif;
@@ -39,7 +39,7 @@
       margin: 18px 0;
       color: #ffb3d9;
     }
-    esp-web-install-button::part(button) {
+    .btn {
       background: #ff2a85;
       color: #ffffff;
       font-weight: bold;
@@ -68,7 +68,9 @@
       </ul>
     </div>
 
-    <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+    <esp-web-install-button manifest="manifest.json">
+      <button slot="activate" class="btn">Connect &amp; Update</button>
+    </esp-web-install-button>
 
     <div class="hint">Requires Google Chrome, Microsoft Edge, or Opera on Mac/Windows.</div>
   </div>
